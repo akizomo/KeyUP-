@@ -1,4 +1,4 @@
-// Key↑ content script — forwards DOM events to the offscreen audio document
+// KeyUP content script — forwards DOM events to the offscreen audio document
 // and renders the Lv3 particle burst when offscreen announces it via storage.
 //
 // PRIVACY: This script does NOT log, store, or transmit keystroke content.

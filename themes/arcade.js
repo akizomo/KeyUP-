@@ -1,4 +1,4 @@
-// Key↑ — Arcade theme (8-bit Tone.js synth, original Key↑ sound)
+// KeyUP — Arcade theme (8-bit Tone.js synth, original KeyUP sound)
 // Self-contained theme module. Registered onto window.KeyUpThemes.arcade.
 
 // Guide metadata — registered before the Tone guard so the popup can read it.

@@ -1,6 +1,6 @@
 # Audio Credits
 
-All audio samples bundled in this directory were collected by the Key↑ team
+All audio samples bundled in this directory were collected by the KeyUP team
 during development. Fill in the source and license for each file below before
 submitting a public release.
 
@@ -23,4 +23,4 @@ submitting a public release.
 ## Logo
 
 - `keyup-logo.svg`, `keyup-logo-white.svg`, `keyup-icon-src.svg`
-  - Original artwork by the Key↑ team, all rights reserved.
+  - Original artwork by the KeyUP team, all rights reserved.

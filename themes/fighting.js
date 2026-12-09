@@ -1,4 +1,4 @@
-// Key↑ — Fighting theme. Registered on window.KeyUpThemes.fighting.
+// KeyUP — Fighting theme. Registered on window.KeyUpThemes.fighting.
 // Tier is key-driven (small = char, mid = punct/space, large = Enter).
 // Cmd+Enter = KO (gong + long cheer that fades after 3s).
 
@@ -175,7 +175,7 @@
         .then((r) => r.arrayBuffer())
         .then((ab) => _ctx.decodeAudioData(ab))
         .then((buf) => { hitBuffers[tier][weapon] = buf; })
-        .catch((err) => console.warn('[Key↑] ' + file + ' load failed', err));
+        .catch((err) => console.warn('[KeyUP] ' + file + ' load failed', err));
     };
     _loadHit('small', 'punch', 'punch_small.mp3');
     _loadHit('small', 'kick',  'kick_small.mp3');
@@ -189,21 +189,21 @@
       .then((r) => r.arrayBuffer())
       .then((ab) => _ctx.decodeAudioData(ab))
       .then((buf) => { koGongBuffer = buf; })
-      .catch((err) => console.warn('[Key↑] ko_gong.mp3 load failed', err));
+      .catch((err) => console.warn('[KeyUP] ko_gong.mp3 load failed', err));
 
     // KO voice shout — layered on top of the gong.
     fetch(_url('assets/ko_voice.mp3'))
       .then((r) => r.arrayBuffer())
       .then((ab) => _ctx.decodeAudioData(ab))
       .then((buf) => { koVoiceBuffer = buf; })
-      .catch((err) => console.warn('[Key↑] ko_voice.mp3 load failed', err));
+      .catch((err) => console.warn('[KeyUP] ko_voice.mp3 load failed', err));
 
     // Click whoosh (punch swing) — used for mouse clicks.
     fetch(_url('assets/punch_whoosh.mp3'))
       .then((r) => r.arrayBuffer())
       .then((ab) => _ctx.decodeAudioData(ab))
       .then((buf) => { whooshBuffer = buf; })
-      .catch((err) => console.warn('[Key↑] punch_whoosh.mp3 load failed', err));
+      .catch((err) => console.warn('[KeyUP] punch_whoosh.mp3 load failed', err));
 
     // Linebreak (plain Enter w/o KO context — soft body hit)
     lineKick = new Tone.MembraneSynth({

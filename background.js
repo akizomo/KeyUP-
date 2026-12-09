@@ -1,4 +1,4 @@
-// Key↑ background service worker.
+// KeyUP background service worker.
 // - Owns the offscreen audio document.
 // - Proxies chrome.storage for the offscreen document (which has no storage
 //   API access).
@@ -40,10 +40,10 @@ async function ensureOffscreen() {
       url: OFFSCREEN_URL,
       reasons: ['AUDIO_PLAYBACK'],
       justification:
-        'Play Key↑ typing SE and invincible BGM independent of page navigation.',
+        'Play KeyUP typing SE and invincible BGM independent of page navigation.',
     })
     .catch((e) => {
-      console.warn('[Key↑] offscreen create failed', e);
+      console.warn('[KeyUP] offscreen create failed', e);
     })
     .finally(() => {
       creatingOffscreen = null;
@@ -76,7 +76,7 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
           target: 'keyup-offscreen',
         });
       } catch (e) {
-        console.warn('[Key↑ SW] relay failed', e);
+        console.warn('[KeyUP SW] relay failed', e);
       }
     })();
     return false;

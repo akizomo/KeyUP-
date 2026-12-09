@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build a Chrome Web Store upload zip for Key↑.
+# Build a Chrome Web Store upload zip for KeyUP.
 # Excludes LP / docs, build artifacts, tooling configs, and VCS metadata.
 
 set -euo pipefail

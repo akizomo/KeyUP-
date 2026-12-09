@@ -1,4 +1,4 @@
-// Key↑ offscreen document — owns the audio engine and routes events to the
+// KeyUP offscreen document — owns the audio engine and routes events to the
 // active theme. Themes register themselves onto window.KeyUpThemes.
 //
 // Note: offscreen documents have NO chrome.storage access. All storage
@@ -39,12 +39,12 @@
   async function loadTheme(id) {
     const next = THEMES[id] || THEMES[DEFAULT_THEME];
     if (!next) {
-      console.error('[Key↑ offscreen] no themes available');
+      console.error('[KeyUP offscreen] no themes available');
       return;
     }
     if (activeTheme === next) return;
     if (activeTheme) {
-      try { activeTheme.destroy(); } catch (e) { console.warn('[Key↑] theme destroy failed', e); }
+      try { activeTheme.destroy(); } catch (e) { console.warn('[KeyUP] theme destroy failed', e); }
     }
     activeTheme = next;
     try {
@@ -61,7 +61,7 @@
       });
       activeTheme.setVolume(settings.volume);
     } catch (e) {
-      console.error('[Key↑ offscreen] theme init failed', e);
+      console.error('[KeyUP offscreen] theme init failed', e);
     }
   }
 
